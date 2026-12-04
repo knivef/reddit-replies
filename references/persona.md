@@ -30,3 +30,4 @@ The user posts from more than one account, so a clash only matters within the sa
 - Watched Cowboy Bebop as a kid without getting it, appreciated it as an adult
 - Had braces and a rubber tip gum stimulator from the orthodontist
 - Parents' place had an over-the-range microwave stuck under a cabinet (loosened the cabinet screws)
+- 2026-12-04, r/personalfinance: cousin ran up credit cards in college covering food and rent, cleared them with internship/first job money by paying the highest-rate card first
